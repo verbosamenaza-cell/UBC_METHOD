@@ -110,7 +110,7 @@ _RSS = {
     "Cámaras y pilares":          (0, 0, 3, 6,   0, 0, 2, 6,   0, 0, 0, 0),
     "Cámaras almacén":            (0, 1, 3, 4,   0, 1, 3, 4,   0, 2, 3, 3),
     "Corte y relleno":            (0, 1, 3, 3,   3, 5, 4, 2,   1, 3, 2, 2),
-    "Hundimiento por rebanadas":  (3, 2, 1, 0,   3, 2, 2, 2,   2, 2, 1, 1),
+    "Hundimiento por rebanadas":  (3, 2, 1, 0,   3, 2, 2, 3,   2, 2, 1, 1),
     "Entibación con marcos":      (4, 3, 1, 0,   4, 2, 1, 0,   3, 2, 0, 0),
 }
 
